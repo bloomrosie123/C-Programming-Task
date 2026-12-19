@@ -1,6 +1,6 @@
 #include <stdio.h>
 int main() { 
-int seconds, hours, minutes, rem,ch;
+int seconds, hours, minutes, rem;
 printf("Enter time in seconds: ");
 while(scanf("%d",&seconds)!=1||seconds<0){
     while(getchar()!='\n');
